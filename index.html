@@ -1,133 +1,51 @@
-<!DOCTYPE html>
-<html lang="en">
+<html>
+
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Login Page</title>
-  <style>
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-      font-family: system-ui, -apple-system, sans-serif;
-    }
-
-    body {
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      min-height: 100vh;
-      background-color: #f3f4f6;
-    }
-
-    .login-card {
-      background: #ffffff;
-      padding: 2rem;
-      border-radius: 8px;
-      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
-      width: 100%;
-      max-width: 380px;
-    }
-
-    .login-card h2 {
-      margin-bottom: 1.5rem;
-      text-align: center;
-      color: #111827;
-    }
-
-    .form-group {
-      margin-bottom: 1rem;
-    }
-
-    .form-group label {
-      display: block;
-      margin-bottom: 0.4rem;
-      font-size: 0.9rem;
-      color: #374151;
-    }
-
-    .form-group input {
-      width: 100%;
-      padding: 0.65rem;
-      border: 1px solid #d1d5db;
-      border-radius: 5px;
-      font-size: 1rem;
-    }
-
-    .form-group input:focus {
-      outline: none;
-      border-color: #2563eb;
-    }
-
-    .form-options {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      font-size: 0.85rem;
-      margin-bottom: 1.25rem;
-    }
-
-    .form-options a {
-      color: #2563eb;
-      text-decoration: none;
-    }
-
-    .btn-submit {
-      width: 100%;
-      padding: 0.75rem;
-      background-color: #2563eb;
-      color: #ffffff;
-      border: none;
-      border-radius: 5px;
-      font-size: 1rem;
-      font-weight: 600;
-      cursor: pointer;
-    }
-
-    .btn-submit:hover {
-      background-color: #1d4ed8;
-    }
-
-    .signup-link {
-      margin-top: 1.25rem;
-      text-align: center;
-      font-size: 0.85rem;
-      color: #4b5563;
-    }
-
-    .signup-link a {
-      color: #2563eb;
-      text-decoration: none;
-    }
-  </style>
+    <title> REGISTRATION FORM </title>
+    <link rel="stylesheet" href="Registration Form.css">
 </head>
+
 <body>
+    <div class="Registration">
+        <h2> REGISTER HERE..</h2>
+        <div class="container">
+            <form>
+                <img class="avatar" src="I80W1Q0.png" alt="avatar image">
+                <br>
+                <br>
+                <label style="text-align: left;">Full Name:</label><br>
+                <input type="text" name="user name" placeholder="Name.." required>
+                <br>
+                <label>Email:</label> <br>
+                <input type="text" name="email address" placeholder="Email Address.." required>
+                <br>
+                <label>Date of Birth:</label><br>
+                <input type="date" name="DOB" required><br>
+                <br>
 
-  <div class="login-card">
-    <h2>Sign In</h2>
-    <form action="/login" method="POST">
-      <div class="form-group">
-        <label for="email">Email</label>
-        <input type="email" id="email" name="email" placeholder="you@example.com" required>
-      </div>
-
-      <div class="form-group">
-        <label for="password">Password</label>
-        <input type="password" id="password" name="password" placeholder="••••••••" required>
-      </div>
-
-      <div class="form-options">
-        <label><input type="checkbox" name="remember"> Remember me</label>
-        <a href="#">Forgot password?</a>
-      </div>
-
-      <button type="submit" class="btn-submit">Log In</button>
-    </form>
-
-    <div class="signup-link">
-      Don't have an account? <a href="#">Sign up</a>
+                <label>Country: </label> <br>
+                <select name="country">
+                    <option value="select" disabled selected>--Select Country--</option>
+                    <option value="India">INDIA</option>
+                    <option value="USA">USA</option>
+                    <option value="Canada">CANDA</option>
+                    <option value="UK">UK</option>
+                    <option value="ENGLAND">ENGLAND</option>
+                </select>
+                <br>
+                <label>Phone Number:</label><br>
+                <input type="tel" name="Phone Number" placeholder="Enter Phone Number..">
+                <br>
+                <label>Password: </label> <br>
+                <input type="password" name="user password" placeholder="Password" required>
+                <br>
+                <label>Confirm Password: </label> <br>
+         <input type="password" name="confirm user password" placeholder="Confirm Password" required>
+                <br>
+                <input type="checkbox" required> I agree to Terms & Conditions<br>
+                <input type="Submit" value="REGISTER">
+        </div>
+        </form>
     </div>
-  </div>
-
 </body>
 </html>
